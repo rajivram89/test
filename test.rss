@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AWS Service Status – Test Feed</title>
+    <link>https://example.com/status</link>
+    <description>Mock AWS status feed for Grafana testing</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 17 Jan 2025 12:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>Test Event: S3 Performance Degradation</title>
+      <link>https://example.com/status/s3-test</link>
+      <pubDate>Fri, 17 Jan 2025 11:45:00 GMT</pubDate>
+      <description>S3 is experiencing simulated performance issues in this test feed.</description>
+    </item>
+
+    <item>
+      <title>Test Event: EC2 Instance Launch Delays</title>
+      <link>https://example.com/status/ec2-test</link>
+      <pubDate>Fri, 17 Jan 2025 11:30:00 GMT</pubDate>
+      <description>EC2 launch delays are being simulated for testing purposes.</description>
+    </item>
+
+    <item>
+      <title>Test Event: RDS Connectivity Interruption</title>
+      <link>https://example.com/status/rds-test</link>
+      <pubDate>Fri, 17 Jan 2025 11:00:00 GMT</pubDate>
+      <description>RDS connectivity interruption simulated for dashboard validation.</description>
+    </item>
+
+  </channel>
+</rss>
